@@ -1,6 +1,6 @@
-# AquaCare
+# AquaLog
 
-AquaCare ist eine App zur Aquarien-Wartung für iPhone: Wasserwechsel und Fütterungen erinnern und abhaken, Wasserwerte erfassen und grafisch verfolgen, Temperatur loggen, mehrere Aquarien und Fischarten mit Fotogalerie verwalten. Eine Apple-Watch-Version ist geplant, aber noch nicht umgesetzt.
+AquaLog ist eine App zur Aquarien-Wartung für iPhone: Wasserwechsel und Fütterungen erinnern und abhaken, Wasserwerte erfassen und grafisch verfolgen, Temperatur loggen, mehrere Aquarien und Fischarten mit Fotogalerie verwalten. Eine Apple-Watch-Version ist geplant, aber noch nicht umgesetzt.
 
 Die App wurde ursprünglich nur für den eigenen Gebrauch entwickelt. Ich habe mich entschieden, sie auch anderen zur Verfügung zu stellen, die ihre Aquarien pflegen.
 
